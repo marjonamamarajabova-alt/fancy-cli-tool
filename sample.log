@@ -1,0 +1,8 @@
+INFO server started 
+ERROR failed to load config
+INFO request received
+ERROR timeout on request
+INFO user logged in
+ERROR database connection lost
+
+
